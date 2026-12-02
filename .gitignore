@@ -1,0 +1,17 @@
+# Rust backend
+/be/target/
+/be/.env
+/be/*.db
+
+# SvelteKit frontend
+/fe/node_modules/
+/fe/.svelte-kit/
+/fe/build/
+/fe/dist/
+/fe/.env
+/fe/.env.*
+!/fe/.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
